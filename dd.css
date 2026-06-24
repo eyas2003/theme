@@ -1,0 +1,50 @@
+.dark-theme {
+  background: rgb(2, 22, 69);
+  color: beige;
+}
+
+.dark-theme .hed {
+  background: skyblue;
+  color: white;
+  padding: 25px;
+  margin: 20px;
+}
+
+.dark-theme .nav {
+  background: orange;
+  color: aliceblue;
+    padding: 25px;
+    margin: 20px;
+
+}
+
+.dark-theme .sidebar {
+  background: darkviolet;
+  color: pink;
+    padding: 25px;
+    margin: 20px;
+
+}
+
+.dark-theme .card {
+  background: green;
+  color: white;
+    padding: 25px;
+    margin: 20px;
+
+}
+
+.dark-theme .card2 {
+  background: orange;
+  color: white;
+    padding: 25px;
+    margin: 20px;
+
+}
+.dark-theme footer{
+  background: red;
+  color: white;
+  padding: 25px;
+  margin: 20px;
+
+}
